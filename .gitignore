@@ -1,0 +1,8 @@
+# Build output
+*.exe
+*.o
+*.out
+
+# Editors
+.vscode/
+.idea/

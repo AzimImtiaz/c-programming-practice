@@ -1,6 +1,6 @@
-# C Programming in 2nd Semester
+# C programming practice
 
-Beginner level C programs that I practiced in my 2nd semester. Every file is a separate program that solves one small problem, so you can open, compile and run any of them on its own.
+Beginner-level C programs, from input and output to pointers and structures. Every file is a separate program that solves one small problem, so you can open, compile and run any of them on its own.
 
 ## Programs
 
@@ -74,7 +74,7 @@ You need a C compiler such as GCC (MinGW on Windows).
 
 The file names have spaces, so keep the quotes:
 
-```
+```bash
 gcc "Prime Number Checker.c" -o prime
 ```
 
@@ -87,8 +87,16 @@ You can also open any file in Code::Blocks, Dev-C++ or VS Code and run it from t
 
 ## Example
 
-```
+```text
 Enter an integer number:
 29
 29 is a prime number
 ```
+
+## History
+
+I wrote the first seven programs in May 2025, during my 2nd semester: Basic Calculation, Area Parameter, Calculate Interest, Convert Days, Swap Number, Simple Grading System and Upper Lower Case Finder. The other 27 were added in December 2026.
+
+## License
+
+[MIT](LICENSE)
