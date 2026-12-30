@@ -95,7 +95,7 @@ Enter an integer number:
 
 ## History
 
-I wrote the first seven programs in May 2025, during my 2nd semester: Basic Calculation, Area Parameter, Calculate Interest, Convert Days, Swap Number, Simple Grading System and Upper Lower Case Finder. The other 27 were added in December 2026.
+I wrote the first seven programs in May 2025, during my 3rd semester: Basic Calculation, Area Parameter, Calculate Interest, Convert Days, Swap Number, Simple Grading System and Upper Lower Case Finder. The other 27 were added in December 2026.
 
 ## License
 
